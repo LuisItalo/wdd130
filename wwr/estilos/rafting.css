@@ -636,6 +636,125 @@ footer p {
     text-decoration: none;
 }
 
+/* Página Inicial (index.html) */
+.home-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.25rem 0 2.5rem;
+}
+
+.home-hero {
+    position: relative;
+    border: 1px solid var(--borda-neutra);
+    background-color: var(--fundo-escuro);
+    overflow: hidden;
+    margin: 1.25rem 0;
+}
+
+.home-hero > img {
+    display: block;
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    opacity: 0.35;
+}
+
+.home-hero-overlay {
+    position: relative;
+    z-index: 2;
+    padding: 1.5rem;
+    background-color: var(--fundo-claro);
+    border-top: 1px solid var(--borda-neutra);
+    text-align: center;
+}
+
+.home-hero-overlay h1 {
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    margin-bottom: 0.65rem;
+}
+
+.home-hero-overlay p {
+    max-width: 680px;
+    margin: 0 auto 1.15rem;
+    padding: 0;
+    line-height: 1.5;
+}
+
+.home-hero-overlay .btn-contato {
+    display: inline-block;
+    width: auto;
+    text-decoration: none;
+}
+
+.home-grid-secao {
+    background-color: var(--fundo-cinza);
+    border: 1px solid var(--borda-neutra);
+    padding: 1.5rem;
+    margin: 1.25rem 0;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.home-destaques,
+.home-newsletter {
+    background-color: var(--fundo-claro);
+    border: 1px solid var(--borda-neutra);
+    padding: 1.25rem;
+    margin: 0;
+}
+
+.home-destaques h2,
+.home-newsletter h2 {
+    text-align: left;
+    margin-bottom: 0.65rem;
+}
+
+.home-destaques p,
+.home-newsletter p {
+    margin: 0 0 1rem;
+    padding: 0;
+    line-height: 1.5;
+}
+
+.home-foto-destaque {
+    margin: 0 0 1.15rem;
+}
+
+.home-foto-destaque img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    border: 1px solid var(--borda-neutra);
+    margin-bottom: 0.45rem;
+}
+
+.home-foto-destaque figcaption {
+    font-size: 0.88rem;
+}
+
+.home-destaques .btn-contato {
+    display: inline-block;
+    width: auto;
+    text-decoration: none;
+}
+
+@media (max-width: 860px) {
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-destaques h2,
+    .home-newsletter h2 {
+        text-align: center;
+    }
+}
+
 @media (max-width: 860px) {
 
     .passeios-hero,
