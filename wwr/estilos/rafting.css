@@ -2,9 +2,9 @@
     --fundo-claro: #ffffff;
     --fundo-cinza: #e6f4f8;
     --fundo-escuro: #0f4c5c;
-    --destaque-verde: #2d6a4f;
-    --destaque-verde-escuro: #1b4332;
-    --destaque-ambar: #b45309;
+    --destaque-verde: #1b4332;
+    --destaque-verde-escuro: #081c15;
+    --destaque-ambar: #92400e;
     --borda-neutra: #1b4965;
     --texto-principal: #102a32;
     --texto-claro: #ffffff;
@@ -637,6 +637,7 @@ footer p {
 }
 
 @media (max-width: 860px) {
+
     .passeios-hero,
     .roteiros-grid {
         grid-template-columns: 1fr;
